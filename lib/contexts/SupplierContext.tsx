@@ -24,12 +24,12 @@ interface SupplierContextType {
 }
 
 const initialState: SupplierData = {
-  estoqueFisico: 1248,
-  vendasHoje: 18,
-  receitaDia: 2450,
-  totalSellers: 12,
-  metaMensal: 10000, // Meta de R$ 10.000
-  producao: { almoxarifado: 1200, corte: 800, costura: 1500, estoque: 3500 },
+  estoqueFisico: 0,
+  vendasHoje: 0,
+  receitaDia: 0,
+  totalSellers: 0,
+  metaMensal: 0,
+  producao: { almoxarifado: 0, corte: 0, costura: 0, estoque: 0 },
 };
 
 const SupplierContext = createContext<SupplierContextType | undefined>(undefined);
